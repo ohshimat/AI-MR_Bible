@@ -1,0 +1,8 @@
+title: AI-MR_Bible
+url: "https://ohshimat.github.io"
+baseurl: "/AI-MR_Bible"
+lang: ja
+markdown: kramdown
+exclude:
+  - README.md
+  - .gitignore

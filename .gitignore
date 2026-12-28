@@ -1,0 +1,8 @@
+# Local environment and generated files
+.env
+.env.*
+_site/
+.jekyll-cache/
+.sass-cache/
+.DS_Store
+Thumbs.db
