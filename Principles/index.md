@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "理念・設計原則"
+title: "Principles"
 ---
 
-# 理念・設計原則
+# Principles
 
-研究知識の記録，出典管理，モデルと実行環境の分離，安全性と再現性に関する原則を整理する．
+研究理念・設計思想．
 
-現在は初期構成．資料の出典・公開範囲・検証状態を確認したうえで順次登録する．
-
-[トップへ]({{ '/' | relative_url }})
+- [Philosophy](Philosophy/)
+- [DesignPrinciples](DesignPrinciples/)
+- [Glossary](Glossary/)

@@ -13,29 +13,14 @@ AI・MR・身体圏サンドボックスの研究知識を整理し，継続的�
 
 ## Contents
 
-### 研究知識体系
-
-- [Principles](Principles/) — 研究理念・憲章・設計原則
-- [Foundations](Foundations/) — AIの基礎理論・技術
-- [Architecture](Architecture/) — AI・MRアーキテクチャ
-- [Models](Models/) — 個別AIモデルの技術百科
-- [LocalAI](LocalAI/) — ローカルAI・推論環境
-- [Harness](Harness/) — Protocol・Harness・Tool・Skill
-- [EmbodiedAI](EmbodiedAI/) — 身体性・Physical AI・Robotics
-- [XR-MR](XR-MR/) — XR・MR・空間インタフェース
-- [Implementation](Implementation/) — 実装技術・開発手順
-- [Verification](Verification/) — 評価・検証・安全性
-- [Computing](Computing/) — GPU・計算資源・ハードウェア
-- [ResearchEngineering](ResearchEngineering/) — 研究開発方法論・共同作業
-- [Experiments](Experiments/) — 実験結果・再現性・経験知
-- [Literature](Literature/) — 論文・先行研究・文献解説
-- [Glossary](Glossary/) — 用語集・概念定義
-
-### 知識の収集・成熟過程
-
-- [TechnologyWatch](TechnologyWatch/) — 日次・週次AIニュース
-- [ResearchNotes](ResearchNotes/) — 研究メモ・考察・仮説
-- [Recovery](Recovery/) — 旧バイブル復元資料・来歴
+- [Principles](Principles/) — 研究理念・設計思想
+- [AI](AI/) — AIの理論・技術
+- [Sandbox](Sandbox/) — 身体圏サンドボックス
+- [XR-MR](XR-MR/) — XR・MR技術
+- [Computing](Computing/) — 計算資源・実行基盤
+- [Engineering](Engineering/) — 研究開発・実装・検証
+- [Knowledge](Knowledge/) — 知識の収集・成熟
+- [Documents](Documents/) — プロジェクト管理
 
 ## Management
 
