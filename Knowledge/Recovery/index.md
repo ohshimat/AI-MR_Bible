@@ -15,3 +15,13 @@ title: "復旧台帳"
 | 最新統合原本 | 未特定 |
 
 資料は原本・復元案・追補候補を区別し，来歴と版を記録する．本サイト初期構成は旧原本の復元完了を意味しない．
+
+## Phase 1｜第一次棚卸し
+
+- [知識・資料の総棚卸し](RecoveryInventory.html)
+- [バイブル形成史](BibleHistory.html)
+- [旧章構成の復元](OriginalTableOfContents.html)
+- [原資料・出典・来歴台帳](SourceRegistry.html)
+- [復元活動の進捗記録](RecoveryLog.html)
+
+旧原本との照合は継続する．
