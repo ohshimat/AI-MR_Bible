@@ -10,3 +10,8 @@ AI，MR，身体圏サンドボックスに関する公開可能なアーキテ�
 現在は初期構成．資料の出典・公開範囲・検証状態を確認したうえで順次登録する．
 
 [トップへ]({{ '/' | relative_url }})
+
+## Phase 2｜理念・概念
+
+- [身体圏サンドボックスの基本構想](SandboxOverview.html)
+- [協調知（Coordinative Intelligence）](CoordinativeIntelligence.html)
