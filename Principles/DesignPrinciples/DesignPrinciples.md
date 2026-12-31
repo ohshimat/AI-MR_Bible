@@ -21,3 +21,7 @@ Version 0.1 — 2026-12-28．Phase 2承認済み公開用再構成．来歴：Re
 | Verifiability | 機能・動作・成果を独立して検証可能にする |
 
 八原則への統合はPhase 2の整理である．
+
+## 2026-12-31｜実践例：機能分担と構造的安定性
+
+[二重AIと機能分担アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)と[Garageの実装構想](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceArchitecture.md)を相互参照する．記憶資源の役割分け，COCKPITと交換可能なPIT，メインプロセス・AI Actor・AI Frontendの責務分離に基本原則を適用する．八原則の追加・変更ではない．物理構成の一部は実装済み，二重AI・PIT運用は検証予定．

@@ -15,3 +15,5 @@ AI，MR，身体圏サンドボックスに関する公開可能なアーキテ�
 
 - [身体圏サンドボックスの基本構想](SandboxOverview.html)
 - [協調知（Coordinative Intelligence）](CoordinativeIntelligence.html)
+
+- [二重AIと機能分担アーキテクチャ](DualAIArchitecture.html) — FIAT4500との論理・物理対応（2026-12-31構想）．

@@ -22,6 +22,10 @@ AI・MR・身体圏サンドボックスの研究知識を整理し，継続的�
 - [Knowledge](Knowledge/) — 知識の収集・成熟
 - [Documents](Documents/) — プロジェクト管理
 
+## 研究構想の接続（2026-12-31）
+
+[二重AIと機能分担アーキテクチャ](Sandbox/Architecture/DualAIArchitecture.html) — [Garage / FIAT4500の物理実装構想](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceArchitecture.md)と相互参照．
+
 ## Management
 
 - [基本構造](Documents/Structure.html)
