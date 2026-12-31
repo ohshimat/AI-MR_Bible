@@ -54,8 +54,8 @@ FIAT4500のストレージは役割別に分ける．COCKPIT（C:）は恒常的
 ## 5．相互参照と管理責務
 
 - 論理的アーキテクチャの記録主体：AI-MR_Bible（本ページ）．
-- 物理構成・ストレージ運用・整備状態の記録主体：[Garage — FIAT4500 機能分担アーキテクチャ](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceArchitecture.md)．
-- [Garageの設計・運用原則](https://github.com/ohshimat/Garage/blob/main/Documents/DesignPrinciples.md)と[基本設計原則](../../Principles/DesignPrinciples/DesignPrinciples.html)を相互参照する．
+- 物理構成・ストレージ運用・整備状態の記録主体：[Garage — FIAT4500 機能分担アーキテクチャ](https://ohshimat.github.io/Garage/FIAT4500/ResourceArchitecture.html)．
+- [Garageの設計・運用原則](https://ohshimat.github.io/Garage/Documents/DesignPrinciples.html)と[基本設計原則](../../Principles/DesignPrinciples/DesignPrinciples.html)を相互参照する．
 - [身体圏サンドボックス基本構想](SandboxOverview.html)／[基本概念](../../Principles/Glossary/CoreConcepts.html)．
 
 同じ構想の論理面と物理面を別々の責務で保全し，実装結果はGarageからBibleの検証・研究知識へ還元する．未公開論文の詳細・図表・非公開情報は転載しない．
@@ -66,8 +66,8 @@ FIAT4500のストレージは役割別に分ける．COCKPIT（C:）は恒常的
 
 FIAT4500の割当はこの考え方の具体的な実装構想であり，CPU・GPUへの固定的・排他的な割当をサンドボックスの必須条件としない．論理上の責務と物理資源の対応，処理方法，接続関係を活動と制約に応じて選択し，Experience・Verificationを通じて更新する．既存のActor／Agent，9 Modules，Protocol／Harness，Plasticityの定義は変更しない．独立性・適応の効果は検証対象とする．
 
-詳細：[基本設計原則](../../Principles/DesignPrinciples/DesignPrinciples.html) ／ [Garage設計・運用原則](https://github.com/ohshimat/Garage/blob/main/Documents/DesignPrinciples.md)．
+詳細：[基本設計原則](../../Principles/DesignPrinciples/DesignPrinciples.html) ／ [Garage設計・運用原則](https://ohshimat.github.io/Garage/Documents/DesignPrinciples.html)．
 
 ## 2026-12-31｜活動適応型資源割当の比較実験（計画）
 
-[実験計画 Ver.0.1](../../Engineering/Experiments/ActivityAdaptiveResourceAllocation.html) — 同一サンドボックスで演算4構成・記憶4構成を比較する．最大16候補，未実施．[Garage実機試験計画](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceAllocationTestPlan.md)と連携する．
+[実験計画 Ver.0.1](../../Engineering/Experiments/ActivityAdaptiveResourceAllocation.html) — 同一サンドボックスで演算4構成・記憶4構成を比較する．最大16候補，未実施．[Garage実機試験計画](https://ohshimat.github.io/Garage/FIAT4500/ResourceAllocationTestPlan.html)と連携する．

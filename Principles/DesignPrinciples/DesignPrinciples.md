@@ -27,7 +27,7 @@ Version 0.1 — 2026-12-28．Phase 2承認済み公開用再構成．来歴：Re
 
 身体圏サンドボックスでは，論理的な責務とその実行資源を区別し，ProtocolとHarnessを通じた相互作用の構成・更新を考える．物理資源の変更だけでなく，処理の割当や接続方法の変更も適応の対象となる．詳細は[二重AIと機能分担アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)を参照する．
 
-相互参照：[Garageの設計原則](https://github.com/ohshimat/Garage/blob/main/Documents/DesignPrinciples.md)．
+相互参照：[Garageの設計原則](https://ohshimat.github.io/Garage/Documents/DesignPrinciples.html)．
 
 | 原則 | 内容 |
 |---|---|
@@ -44,4 +44,4 @@ Version 0.1 — 2026-12-28．Phase 2承認済み公開用再構成．来歴：Re
 
 ## 2026-12-31｜実践例：機能分担と構造的安定性
 
-[二重AIと機能分担アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)と[Garageの実装構想](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceArchitecture.md)を相互参照する．記憶資源の役割分け，COCKPITと交換可能なPIT，メインプロセス・AI Actor・AI Frontendの責務分離に基本原則を適用する．八原則の追加・変更ではない．物理構成の一部は実装済み，二重AI・PIT運用は検証予定．
+[二重AIと機能分担アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)と[Garageの実装構想](https://ohshimat.github.io/Garage/FIAT4500/ResourceArchitecture.html)を相互参照する．記憶資源の役割分け，COCKPITと交換可能なPIT，メインプロセス・AI Actor・AI Frontendの責務分離に基本原則を適用する．八原則の追加・変更ではない．物理構成の一部は実装済み，二重AI・PIT運用は検証予定．

@@ -13,7 +13,7 @@ Version 0.1 — 2026-12-31．教授の提案に基づく実験計画案．未実
 
 同一の身体圏サンドボックスの論理構造・機能・活動シナリオを維持し，演算資源への処理割当と記憶資源へのデータ割当を変更してパフォーマンスを比較する．物理資源の能力は機能を一意に規定しないという設計理念を，実装可能性・性能・安定性・再構成可能性の観点から検証する．
 
-初期実験機はFIAT4500（Core i7-14700，64GB RAM，RTX A4500 20GB，Turbo追加予定のRTX A2000 12GB）とする．PITの運用・Turboの動作は未検証．[論理アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)と[Garage実機試験計画](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceAllocationTestPlan.md)を参照する．
+初期実験機はFIAT4500（Core i7-14700，64GB RAM，RTX A4500 20GB，Turbo追加予定のRTX A2000 12GB）とする．PITの運用・Turboの動作は未検証．[論理アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)と[Garage実機試験計画](https://ohshimat.github.io/Garage/FIAT4500/ResourceAllocationTestPlan.html)を参照する．
 
 研究仮説（未検証）：
 
@@ -111,7 +111,7 @@ Architecture → Allocation → Experience → Verification → 次のAllocation
 
 ## 9．相互参照
 
-- [Garage：FIAT4500実機試験計画](https://github.com/ohshimat/Garage/blob/main/FIAT4500/ResourceAllocationTestPlan.md)
+- [Garage：FIAT4500実機試験計画](https://ohshimat.github.io/Garage/FIAT4500/ResourceAllocationTestPlan.html)
 - [二重AIと機能分担アーキテクチャ](../../Sandbox/Architecture/DualAIArchitecture.html)
 - [基本設計原則](../../Principles/DesignPrinciples/DesignPrinciples.html)
 
